@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="254" viewBox="0 0 880 254" role="img" aria-labelledby="title desc">
+  <title id="title">Joyson Vadlya | Developer terminal</title>
+  <desc id="desc">A dark green terminal with a mint circuit trace and a brief signal animation.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#111c1d"/><stop offset="1" stop-color="#091114"/>
+    </linearGradient>
+    <pattern id="grid" width="23" height="23" patternUnits="userSpaceOnUse">
+      <path d="M23 0H0V23" fill="none" stroke="#254143" stroke-width="1"/>
+    </pattern>
+    <clipPath id="round"><rect x="1" y="1" width="878" height="252" rx="19"/></clipPath>
+    <style>
+      .signal { stroke-dasharray: 34 630; stroke-dashoffset: 34; opacity: 0; }
+      .cursor { opacity: .8; }
+      @media (prefers-reduced-motion: no-preference) {
+        .signal { animation: travel 3.8s cubic-bezier(.2,.45,.6,1) .4s 1 both; }
+        .cursor { animation: blink .85s steps(2,start) 4; }
+      }
+      @keyframes travel {
+        0% { stroke-dashoffset: 34; opacity: 0; }
+        12% { opacity: 1; }
+        85% { opacity: 1; }
+        100% { stroke-dashoffset: -620; opacity: 0; }
+      }
+      @keyframes blink { 50% { opacity: .15; } }
+    </style>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="880" height="254" fill="url(#panel)"/>
+    <rect x="565" y="46" width="315" height="208" fill="url(#grid)" opacity=".55"/>
+    <path d="M0 46H880" stroke="#2b4143"/>
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+      <text x="83" y="29" font-size="14" fill="#b2c9c5">joyson01 / profile</text>
+      <text x="32" y="93" font-size="18" font-weight="700" fill="#72e9ae">$ whoami</text>
+      <text x="30" y="151" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#f0fcf7">Joyson Vadlya</text>
+      <text x="33" y="190" font-size="18" fill="#c3d8d3">Cybersecurity / Software Development</text>
+      <text x="33" y="222" font-size="14" fill="#8bd7b6">PYTHON  /  TYPESCRIPT  /  LINUX</text>
+      <text x="845" y="29" font-size="13" fill="#8bd7b6" text-anchor="end">CONNECTED</text>
+    </g>
+    <circle cx="29" cy="23" r="4.5" fill="#6ee7aa"/>
+    <circle cx="45" cy="23" r="4.5" fill="#78a6c8"/>
+    <circle cx="61" cy="23" r="4.5" fill="#e9bd7d"/>
+    <rect class="cursor" x="139" y="77" width="9" height="18" rx="2" fill="#72e9ae"/>
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M578 211H650L692 169H755L799 125H848M578 102H640L674 136H730L774 92H827M644 230L696 178H775L824 229" stroke="#365a57" stroke-width="2"/>
+      <path d="M578 170H624L672 122H728L778 172H848" stroke="#55aa89" stroke-width="2.2"/>
+      <path class="signal" pathLength="620" d="M578 170H624L672 122H728L778 172H848" stroke="#a2ffd0" stroke-width="4"/>
+    </g>
+    <g fill="#102223" stroke="#72e9ae" stroke-width="2">
+      <circle cx="578" cy="170" r="5"/>
+      <circle cx="848" cy="172" r="6"/>
+      <circle cx="827" cy="92" r="4"/>
+      <circle cx="824" cy="229" r="4"/>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="252" rx="19" fill="none" stroke="#3a5954" stroke-width="2"/>
+</svg>
