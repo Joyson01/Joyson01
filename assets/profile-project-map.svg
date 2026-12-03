@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="202" viewBox="0 0 880 202" aria-labelledby="title" role="img">
+<title id="title">Three ways I build: full-stack apps, Linux and Python automation, and experiments with circuits and AR.</title>
+<style>
+.trace{opacity:0;stroke-dasharray:36 270;stroke-dashoffset:36}
+@media (prefers-reduced-motion: no-preference){
+.trace{animation:sweep 2.5s ease-out 1 both}.t2{animation-delay:.6s}.t3{animation-delay:1.15s}
+}
+@keyframes sweep{0%{opacity:0;stroke-dashoffset:36}18%{opacity:1}84%{opacity:1}100%{opacity:0;stroke-dashoffset:-260}}
+</style>
+<g transform="translate(14 9)">
+<rect width="268" height="182" rx="15" fill="#101a1b" stroke="#385451"/>
+<g fill="none" stroke="#7defb4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".74"><rect x="25" y="24" width="204" height="81" rx="10"/><path d="M25 44h204m-182 21h65m-65 18h44"/><path d="M157 63h49m-49 20h49" opacity=".5"/><circle cx="42" cy="34" r="2"/><circle cx="51" cy="34" r="2"/><circle cx="60" cy="34" r="2"/></g>
+<g class="trace t1" fill="none" stroke="#f4fff9" stroke-width="3" stroke-linecap="round"><path d="M47 65h65"/></g>
+<path d="M19 122h230" stroke="#385451"/>
+<g font-family="ui-monospace, Consolas, monospace">
+<text x="21" y="149" font-size="19" font-weight="700" fill="#7defb4">BUILD</text>
+<text x="246" y="149" text-anchor="end" font-size="14" fill="#a2b7b3">01</text>
+<text x="21" y="170" font-size="15" fill="#d8e6e4">Full-stack apps</text>
+</g></g>
+<g transform="translate(306 9)">
+<rect width="268" height="182" rx="15" fill="#101a1b" stroke="#385451"/>
+<g fill="none" stroke="#a9cbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".74"><rect x="25" y="24" width="204" height="81" rx="10"/><path d="M25 44h204M49 63l9 8-9 8m21 0h25m25-8h7l5-10 9 21 9-27 9 16h23"/><circle cx="42" cy="34" r="2"/><circle cx="51" cy="34" r="2"/><circle cx="60" cy="34" r="2"/></g>
+<g class="trace t2" fill="none" stroke="#f4fff9" stroke-width="3" stroke-linecap="round"><path d="M120 71h7l5-10 9 21 9-27 9 16h23"/></g>
+<path d="M19 122h230" stroke="#385451"/>
+<g font-family="ui-monospace, Consolas, monospace">
+<text x="21" y="149" font-size="19" font-weight="700" fill="#a9cbff">AUTOMATE</text>
+<text x="246" y="149" text-anchor="end" font-size="14" fill="#a2b7b3">02</text>
+<text x="21" y="170" font-size="15" fill="#d8e6e4">Linux &amp; Python</text>
+</g></g>
+<g transform="translate(598 9)">
+<rect width="268" height="182" rx="15" fill="#101a1b" stroke="#385451"/>
+<g fill="none" stroke="#ffca8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".74"><path d="M27 81h38l17-17h38l17 17h36l27-27h25M49 41h39l17 17h57l17-18h26M99 105l16-16h31l14 14h49" opacity=".7"/><circle cx="27" cy="81" r="5"/><circle cx="225" cy="54" r="5"/><circle cx="49" cy="41" r="4"/><circle cx="205" cy="40" r="4"/><circle cx="209" cy="103" r="4"/></g>
+<g class="trace t3" fill="none" stroke="#f4fff9" stroke-width="3" stroke-linecap="round"><path d="M27 81h38l17-17h38l17 17h36l27-27h25"/></g>
+<path d="M19 122h230" stroke="#385451"/>
+<g font-family="ui-monospace, Consolas, monospace">
+<text x="21" y="149" font-size="19" font-weight="700" fill="#ffca8e">EXPERIMENT</text>
+<text x="246" y="149" text-anchor="end" font-size="14" fill="#a2b7b3">03</text>
+<text x="21" y="170" font-size="15" fill="#d8e6e4">Circuits &amp; AR</text>
+</g></g>
+</svg>
