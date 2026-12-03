@@ -1,5 +1,7 @@
 # Joyson Austin Vadlya
 
+![Developer terminal with a mint circuit trace](./assets/profile-terminal.svg)
+
 **Computer Engineering student focused on cybersecurity and software development**
 
 I build applications with Python and TypeScript, from Linux desktop tools to full-stack web apps. I’m studying web application security and networking alongside my project work.
