@@ -1,38 +1,74 @@
-# Joyson Austin Vadlya
+<p align="center">
+  <img src="assets/wraith-console.svg" width="860" alt="WRAITH player profile: Joyson Austin Vadlya, cybersecurity and software development">
+</p>
 
-![Developer terminal with a mint circuit trace](./assets/profile-terminal.svg)
+<h1 align="center">Joyson Austin Vadlya</h1>
+<p align="center"><b>Computer Engineering @ SJCEM · Cybersecurity · Software Development</b></p>
+<p align="center">
+  <a href="#02--mission-select">MISSIONS</a> ·
+  <a href="#03--loadout">LOADOUT</a> ·
+  <a href="https://in.linkedin.com/in/joyson-vadlya">LINKEDIN</a> ·
+  <a href="https://github.com/Joyson01?tab=repositories">REPOSITORIES</a>
+</p>
 
-**Computer Engineering student at SJCEM · Cybersecurity and software development**
+---
 
-I build full-stack apps and Linux tools with Python and TypeScript. I’m currently studying web application security and networking, and building Circuitpal to make electronics easier to learn.
+## 01 · Player Profile
 
-[Featured work](#featured-work) · [More projects](#more-projects) · [LinkedIn](https://in.linkedin.com/in/joyson-vadlya)
+I build full-stack applications and Linux tools with Python and TypeScript. I’m studying web application security and networking, and exploring how to make circuits easier for beginners to understand.
 
-## Featured work
+<details>
+<summary><b>▸ Open player dossier</b></summary>
 
-![Project map: full-stack apps, Linux automation, and experiments with circuits and AR](./assets/profile-project-map.svg)
+- **Current build:** Circuitpal, a hands-on way to learn circuits.
+- **Current focus:** Web application security, networking, and Linux.
+- **Team capstone:** Spectacular Spectacles, an exploratory AR wearable project.
 
-### 01 / Full-stack applications
+</details>
 
-- **[AttedDEL / SAMS](https://github.com/Joyson01/SAMS)** `React` `TypeScript` `FastAPI` `OpenCV`  
-  A classroom attendance system with role-based dashboards, timetables, and staff review of camera-assisted attendance.
-- **[Invoice PDF to Excel](https://github.com/Joyson01/Invoice-to-Excel)** `Python` `OCR`  
-  Extracts data from invoice PDFs, lets users review it before export, and generates Excel workbooks. OCR runs locally.
+---
 
-### 02 / Desktop tools and simulations
+## 02 · Mission Select
 
-- **[MARUTI](https://github.com/Joyson01/AI-Desktop-Assistant)** `Python` `PySide6` `Linux`  
-  A desktop assistant that opens apps and handles everyday commands by voice or text, in English and Hindi.
-- **[Greedy Round Robin Scheduler](https://github.com/Joyson01/GreedyRRScheduler)** `Python` `Streamlit`  
-  Compares CPU scheduling strategies side by side by waiting time, turnaround time, and context switches.
+<p align="center">
+  <img src="assets/wraith-missions.svg" width="860" alt="Featured missions: AttedDEL, MARUTI, and Circuitpal">
+</p>
 
-### 03 / Currently building
+### `MISSION 01` · AttedDEL / SAMS
+A collaborative classroom attendance system with timetables, role-based dashboards, and staff review of camera-assisted attendance.
 
-- **[Circuitpal](https://circuitpal.com/)** · An interactive electronics learning project. Beginners can wire a virtual breadboard and simulate circuits, starting with an LED and a resistor.
+`React` `TypeScript` `FastAPI` `OpenCV` · [Inspect repository ↗](https://github.com/Joyson01/SAMS)
 
-## More projects
+### `MISSION 02` · MARUTI
+A Linux assistant that handles everyday desktop commands through voice or text in English and Hindi.
 
-- **Spectacular Spectacles** · A team capstone exploring how AI-powered AR glasses could help wearers in real time. [LinkedIn project listing](https://in.linkedin.com/in/joyson-vadlya)
-- **[Netflicks / NetFlex](https://github.com/Joyson01/Netflicks-Video-Player-)** · A Python/Tkinter media player with a newer web edition for browsing and playing openly licensed films.
+`Python` `PySide6` `Linux` · [Inspect repository ↗](https://github.com/Joyson01/AI-Desktop-Assistant)
 
-[Browse all public repositories](https://github.com/Joyson01?tab=repositories)
+### `MISSION 03` · Circuitpal
+A beginner-friendly circuit simulator. Start by wiring an LED on a virtual breadboard and see what happens when the circuit runs.
+
+[Open Circuitpal ↗](https://circuitpal.com/)
+
+<details>
+<summary><b>▸ Open project archive</b></summary>
+
+| Project | What it does |
+| --- | --- |
+| [Invoice PDF to Excel](https://github.com/Joyson01/Invoice-to-Excel) | Extracts and validates invoice data with local OCR before exporting to Excel. |
+| [Greedy Round Robin Scheduler](https://github.com/Joyson01/GreedyRRScheduler) | Visualizes how CPU scheduling choices affect waiting time, turnaround time, and context switches. |
+| [Spectacular Spectacles](https://in.linkedin.com/in/joyson-vadlya) | Team capstone exploring AI-assisted AR glasses. |
+| [Netflicks / NetFlex](https://github.com/Joyson01/Netflicks-Video-Player-) | Started as a Python desktop video player; the web edition plays openly licensed films. |
+
+</details>
+
+---
+
+## 03 · Loadout
+
+- **Application development:** `Python` `TypeScript` `React` `FastAPI`
+- **Desktop and computer vision:** `Linux` `PySide6` `OpenCV` `Streamlit`
+- **Studying now:** Web security, networking, and secure software development
+
+---
+
+<p align="center"><sub>WRAITH // END OF PROFILE</sub></p>
